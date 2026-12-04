@@ -1,103 +1,131 @@
-# EXP-1
+## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-EXPT NO: 1	VERIFICATION OF KIRCHHOFF’S LAWS
-NAME:DHARSHINI V
-REG NO:212225100010
+| **Name: DHARSHINI V** |  | **Reg. No.: 212225100010** |  |
+|---|---|---|---|
+| **Date: 02/12/2026** | | **Batch / Section:26OD2200** | |
 
-AIM
+---
 
-a.   To verify Kirchhoff’s Voltage Law (KVL) for the given circuit. 
+## AIM
 
-b.   To verify Kirchhoff’s Current Law (KCL) for the given circuits.
+a. To verify Kirchhoff's Voltage Law (KVL) for the given circuit.
 
-APPARATUS REQUIRED:
+b. To verify Kirchhoff's Current Law (KCL) for the given circuit.
 
-S.No.	Components	Range	Quantity
-1)	Resistor	1kΩ	- 3
-2) Voltmeter (DC)	0-30V	- 3
-3)	Ammeter (DC)	(0-200)mA	- 3
-4)	Bread Board	-	1
-5)	Regulated Power Supply	(0-30)V	- 1
-6)	Connecting wires		As required
+## APPARATUS REQUIRED
 
-THEORY:
+| S. No. | Component | Range / Rating | Quantity |
+|:---:|:---:|:---:|:---:|
+| 1 | Resistor | 1 kΩ | 3 |
+| 2 | DC Voltmeter | 0–30 V | 3 |
+| 3 | DC Ammeter | 0–0.2 A | 3 |
+| 4 | Breadboard | — | 1 |
+| 5 | Regulated Power Supply (RPS) | 0–30 V | 1 |
+| 6 | Connecting wires | As required | As required |
+| 7 | Simulation software | Proteus Design Suite | 1 |
 
-KVL: Kirchhoff's voltage law states that the sum of the voltage differences around any closed loop in a circuit must be zero. A loop in a circuit is any path that ends at the same point at which it starts.
+## THEORY
 
-KCL:
-Kirchhoff's Current Law (KCL) Kirchhoff's Current Law states that the algebraic sum of the currents entering and leaving a node is equal to zero. By convention, currents entering the node are positive, and those leaving a node are negative
+**Kirchhoff's Voltage Law (KVL):** The algebraic sum of all voltage rises and voltage drops around any closed loop in an electrical circuit is zero.
 
+**Kirchhoff's Current Law (KCL):** The algebraic sum of currents at any node is zero. In other words, the total current entering a node is equal to the total current leaving the node.
 
-PROCEDURE:
+## PROCEDURE
 
-a.   KVL:
+### A. Verification of KVL
 
-1.   Connect as per the circuit diagram.
-2.   Check if the RPS voltage is set to zero voltage.
-3.   Check all the meters for null position.
-4.   Switch on the RPS.
-5.   Set the input voltage to a value between 0V to 30V.
-6.   Record the voltage values shown in the voltmeter connected across each resistor.
-7.   Take readings for different values of input voltage and tabulate them.
+1. Connect the circuit as shown in the KVL circuit diagram.
+2. Ensure that the RPS output is set to zero volts before switching it on.
+3. Check that all meters are correctly connected and set to their zero positions.
+4. Switch on the RPS and gradually set the required input voltage within the specified range.
+5. Measure and record the voltage across each resistor using the voltmeters.
+6. Repeat the measurements for different input-voltage values and tabulate the readings.
 
+### B. Verification of KCL
 
-b.  KCL:
+7. Connect the circuit as shown in the KCL circuit diagram.
+8. Ensure that the RPS output is set to zero volts before switching it on.
+9. Check that all meters are correctly connected and set to their zero positions.
+10. Switch on the RPS and gradually set the required input voltage within the specified range.
+11. Measure and record the current in each branch using the ammeters.
+12. Repeat the measurements for different input-voltage values and tabulate the readings.
 
-1.   Connect as per the circuit diagram.
-2.   Check if the RPS voltage is set to zero voltage.
-3.   Check all the meters for null position.
-4.   Switch on the RPS.
-5.   Set the input voltage to a value between 0V to 30V.
-6.   Record the voltage values shown in the ammeter connected to each resistor.
-7.   Take readings for different values of input voltage and tabulate them.
-CIRCUIT DIAGRAM:
+## CIRCUIT DIAGRAMS
 
-CIRCUIT DIAGRAM:
+### A. KVL circuit diagram
 
-a.   KVL:
- <img width="960" height="540" alt="{F363B55D-04A2-42F2-BB03-EF12EBC9FFB7}" src="https://github.com/user-attachments/assets/3ec73719-065a-4c40-a2ac-a11526adb52c" />
-
-<img width="960" height="540" alt="{EC879EFD-033E-4646-AC8B-7516E191B58C}" src="https://github.com/user-attachments/assets/836cccae-86e1-46b1-9af9-6718bc447b0a" />
-
-
-b.  KCL:
- <img width="960" height="540" alt="{D42872F5-C097-4125-BD87-170ABBDAEB25}" src="https://github.com/user-attachments/assets/49851ff1-5488-4fea-8314-b1abbb71df02" /> 
- 
-<img width="960" height="540" alt="{777C38C5-7CE1-493A-8671-FBE7B042019F}" src="https://github.com/user-attachments/assets/426b7319-bc18-4c9e-a50c-81203a15216e" />
-Calculation:
-
-a.  KVL:
-<img width="1000" height="1080" alt="WhatsApp Image 2026-10-04 at 12 35 16 PM" src="https://github.com/user-attachments/assets/f64965cf-db4c-4b91-98c1-04d2011030ea" />
-
-b.  KCL:
-<img width="1488" height="1282" alt="WhatsApp Image 2026-10-04 at 1 34 42 PM" src="https://github.com/user-attachments/assets/9bd24bb8-50fc-4384-98a9-9c85bda97d27" />
-
-
-Tabulation:
-
-a.   KVL:
-| S.No | Parameter | Theoretical Value | Practical / Simulated Value |
-| :---: | :--- | :---: | :---: |
-| 1 | Supply Voltage (Vs) | 100 V | 100 V |
-| 2 | Total Current (I) | 1.0 A | 1.0 A |
-| 3 | Voltage across R1 (V1) | 30.0 V | 30.0 V |
-| 4 | Voltage across R2 (V2) | 50.0 V | 50.0 V |
-| 5 | Voltage across R3 (V3) | 20.0 V | 20.0 V |
-| 6 | Sum of drops (V1+V2+V3) | 100.0 V | 100.0 V |
+<img width="3234" height="2044" alt="image" src="https://github.com/user-attachments/assets/e2d885ee-6e6a-4f22-b7b3-b004fc0f0e5a" />
 
 
 
-b.  KCL:
-| S.No | Parameter | Theoretical Value | Practical / Simulated Value |
-| :---: | :--- | :---: | :---: |
-| 1 | Supply Voltage (V1) | 50 V | 50 V |
-| 2 | Total Current Entering Node (I1) | 1.10 A | 1.10 A |
-| 3 | Branch Current through R4 (I4) | 0.20 A | 0.20 A |
-| 4 | Branch Current through R3 (I3) | 0.30 A | 0.30 A |
-| 5 | Branch Current through R2 (I2) | 0.60 A | 0.60 A |
-| 6 | Sum of Leaving Currents (I4 + I3 + I2) | 1.10 A | 1.10 A |
+**Figure 1:** KVL verification circuit
+
+### B. KCL circuit diagram
+
+<img width="1600" height="1366" alt="image" src="https://github.com/user-attachments/assets/96aeb820-153b-4941-89c0-3cffe32a0875" />
 
 
-RESULT:
 
-Thus, for the given circuit, Kirchhoff’s Laws, (a) KVL and (b) KCL are proved.
+**Figure 2:** KCL verification circuit
+
+## SIMULATION USING PROTEUS
+
+Build the KVL and KCL circuits in Proteus using the same resistor values and supply voltage as the hardware circuit. Place DC voltmeters and DC ammeters from the Virtual Instruments mode, run the simulation, and paste a screenshot showing the meter readings for each circuit.
+
+### A. KVL simulation
+
+<img width="1346" height="632" alt="bee exp 1" src="https://github.com/user-attachments/assets/b25c2073-66fe-4ef5-a794-72a1e15d37d2" />
+
+**Figure 3:** Proteus simulation of KVL circuit
+
+### B. KCL simulation
+
+<img width="1279" height="654" alt="bee exp 1 image" src="https://github.com/user-attachments/assets/6c0b9422-c9e0-434b-97b5-088d4c09e7b3" />
+
+**Figure 4:** Proteus simulation of KCL circuit
+
+## OBSERVATION AND TABULATION
+
+### A. KVL – Voltage measurements
+
+| S. No. | Supply voltage Vs (V) | VR1 (V) | VR2 (V) | VR3 (V) | VR1 + VR2 + VR3 (V) |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/1d8ae4fb-6736-43db-80b9-a0b750d8cc01" />
+
+
+### B. KCL – Current measurements
+
+| S. No. | Supply voltage Vs (V) | Total current It (A) | Branch current I1 (A) | Branch current I2 (A) | Branch current I3 (A) | I1 + I2 + I3 (A) |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+<img width="2915" height="1282" alt="image" src="https://github.com/user-attachments/assets/6545aa4a-937b-4d22-be21-596af33120af" />
+
+
+
+## CALCULATIONS
+
+### A. KVL
+
+According to KVL, **Vs = VR1 + VR2 + VR3**.
+
+Substitute the observed values and verify that the algebraic sum of the voltage drops is approximately equal to the supply voltage.
+
+<img width="2567" height="2160" alt="image" src="https://github.com/user-attachments/assets/71a4c05b-909e-4fc0-a16c-01433eaa7eeb" />
+<img width="3278" height="1087" alt="image" src="https://github.com/user-attachments/assets/8a79e870-9086-4b2e-b917-c60869706f43" />
+
+
+
+### B. KCL
+
+According to KCL, **It = I1 + I2 + I3**.
+
+Substitute the observed values and verify that the total current entering the node is approximately equal to the sum of the branch currents.
+
+<img width="1600" height="1460" alt="image" src="https://github.com/user-attachments/assets/1a2c07f8-4112-4e8b-8bd3-1b643d0eb587" />
+<img width="1024" height="799" alt="image" src="https://github.com/user-attachments/assets/43ecaa56-d0a7-4ba5-9293-ff9cb8f0d6d5" />
+
+
+
+
+## RESULT
+
+Thus, Kirchhoff's Voltage Law (KVL) and Kirchhoff's Current Law (KCL) were verified experimentally and through Proteus simulation for the given circuits.
